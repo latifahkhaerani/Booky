@@ -85,7 +85,7 @@ Design considerations include:
 - Visual hierarchy
 
 **Figma Design:**  
-https://www.figma.com/design/SiIl1A1UdSOVLKrtMjgHD2/Company-Profile---Batch-4?node-id=8411-143671&t=wyqKMkBKZYGo958y-1
+[Booky](https://www.figma.com/proto/YDdMopW8nI2pcxTxXD3Mck/Library-App?node-id=39435-2889&t=xbBIqMLil42R5Avl-0&scaling=scale-down-width&content-scaling=fixed&page-id=39412%3A6528)
 
 ## Deployment
 
